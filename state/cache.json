@@ -229,31 +229,6 @@
       "sha256": "b295b0f07d6b824c799035b49d1998729af975c8ad7af15e68b170544ac4a71c"
     }
   },
-  "740734591:44750328:2026-11-12T19:08:43Z": {
-    "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
-    "name": "gen1recomp++",
-    "version": "0.4.4",
-    "buildVersion": "404",
-    "minOSVersion": "15.0",
-    "sdkVersion": "26.2",
-    "usesScenes": true,
-    "entitlements": [
-      "com.apple.developer.healthkit",
-      "get-task-allow"
-    ],
-    "privacy": {
-      "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking."
-    },
-    "sha256": "7a50a6b7479f46fbcba35911b0b89c20c0c4ab4572142e1c99cb702ab19d47b5",
-    "hasIcon": true,
-    "scanVersion": 2,
-    "duo": {
-      "tag": "duo-com.theboisclub.gen1recompplusplus-0.4.4-404",
-      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.4-404/gen1recomp%2B%2B-0.4.4-ios-duo.ipa",
-      "size": 44748151,
-      "sha256": "808572daf5b70203f304622c8c1e510b1e0f6bd96fb80e6534424ae1e7380a60"
-    }
-  },
   "747088093:44742127:2026-11-14T10:13:55Z": {
     "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
     "name": "gen1recomp++",
@@ -352,6 +327,31 @@
       "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.8-408/gen1recomp%2B%2B-0.4.8-ios-duo.ipa",
       "size": 44801782,
       "sha256": "43b4100ce2f4c824e620d3bb80b2865f3726851aa1f3b2cb4671ccebab45e02b"
+    }
+  },
+  "833027261:44819513:2026-12-04T16:41:15Z": {
+    "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
+    "name": "gen1recomp++",
+    "version": "0.4.9",
+    "buildVersion": "409",
+    "minOSVersion": "15.0",
+    "sdkVersion": "26.2",
+    "usesScenes": true,
+    "entitlements": [
+      "com.apple.developer.healthkit",
+      "get-task-allow"
+    ],
+    "privacy": {
+      "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking."
+    },
+    "sha256": "c3c69f032a05feb5eb8c0ce424b90f6bc3f858ff469f2be0c54a2e0ba946eb82",
+    "hasIcon": true,
+    "scanVersion": 2,
+    "duo": {
+      "tag": "duo-com.theboisclub.gen1recompplusplus-0.4.9-409",
+      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.9-409/gen1recomp%2B%2B-0.4.9-ios-duo.ipa",
+      "size": 44819233,
+      "sha256": "a9692efc519e41163cc97ba676f46d90d6c03820e7ed6cc6129a1de4c835805a"
     }
   }
 }

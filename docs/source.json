@@ -24,6 +24,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.4.9",
+          "buildVersion": "409",
+          "date": "2026-12-04T16:41:19Z",
+          "localizedDescription": "security.ubuntu.com now 403s the openssl pool listing the love-ps4 runtime scrapes for libssl1.1, which failed the PS4 release job. The release job now downloads a pinned libssl1.1 .deb by name, checks its sha256 and hands it to make-pkg-plus.sh through PS4_PKGTOOL_OPENSSL_LIB.\n\nIssues closed\n\n- #3150 [Idea - Not a bug] Derive default enable settings from configured games for a mod\n- #3151 Unable to trade between fire red and emerald\n- #3153 Problem in Red's AI\n- #3154 [Modding API] No way to replace second frame of animated Pokemon sprites\n- #3155 [Gen 2] Crash when opening PC Box: ROM text SetDefaultBoxNames.Box is not in the cache\n- #3156 Lag druing Flamethrower attack animation\n- #3158 Some NPC Pokémon have the wrong ability\n- #3159 FRLG: script menus are confirmed by the A press that opened them when text is instant (Seagallop ferry stuck between One/Two Island, elevator)\n- #3160 Lua memory grows ~0.1 MB on every quick load (F2) and is never released\n- #3162 Stat increases don't show up when you level up a pokémon with rare candies.\n- #3163 Crosshair problem in PokéNav\n- #3164 Sync Bug\n- #3167 Missing Animations Fire Red\n- #3169 Substitute not working correctly in Gen 3\n- #3170 Strength unobtainable in Emerald\n- #3172 Gen 2: changeblock/CUT edits survive CONTINUE, soft reset and return to title\n- #3173 [FireRed/0.4.8] Opponent Pokémon after the lead are never registered as seen\n- #3174 Copy error in android devices touchscreen\n- #3175 Game random Crashes and makes me reupdate\n\nContributors\n\n- @bryanthaboi\n- @Ellimisty\n- @Fileover\n- @Waifu4Life",
+          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.9-409/gen1recomp%2B%2B-0.4.9-ios-duo.ipa",
+          "size": 44819233,
+          "sha256": "a9692efc519e41163cc97ba676f46d90d6c03820e7ed6cc6129a1de4c835805a",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.8",
           "buildVersion": "408",
           "date": "2026-11-17T01:16:00Z",
@@ -62,16 +72,6 @@
           "size": 44741745,
           "sha256": "6a34932b3155a3942359287902892e27e4185737deaf3582cb099a552ab3908e",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.4",
-          "buildVersion": "404",
-          "date": "2026-11-12T19:08:46Z",
-          "localizedDescription": "Bingo\n\nIssues closed\n\n- #3132 [GB audio] Emulation bugs\n- #3133 A nickname on a trainer.party row shows in Gold, Silver and Crystal but is dropped in Red, Blue, Yellow and the Gen 3 games\n- #3134 Opponent held items fail\n\nContributors\n\n- @bryanthaboi\n- @Nexhas28",
-          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.4-404/gen1recomp%2B%2B-0.4.4-ios-duo.ipa",
-          "size": 44748151,
-          "sha256": "808572daf5b70203f304622c8c1e510b1e0f6bd96fb80e6534424ae1e7380a60",
-          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -83,11 +83,11 @@
           "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking."
         }
       },
-      "version": "0.4.8",
-      "versionDate": "2026-11-17T01:16:00Z",
-      "versionDescription": "Added recomp launcher support and some other junk type stuff\n\nIssues closed\n\n- #887 MacOS Closing game just keeps reopening\n- #960 Missing sounds for logging off & walking into NPCs\n- #1151 [Gold] Following up of #1127\n- #1153 Battle hooks can't gate whether an action happens at all\n- #1154 Red rom not installing.\n- #1188 GoldenRod tower softlock\n\nContributors\n\n- @bryanthaboi\n- @Xarishark",
-      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.8-408/gen1recomp%2B%2B-0.4.8-ios-duo.ipa",
-      "size": 44801782,
+      "version": "0.4.9",
+      "versionDate": "2026-12-04T16:41:19Z",
+      "versionDescription": "security.ubuntu.com now 403s the openssl pool listing the love-ps4 runtime scrapes for libssl1.1, which failed the PS4 release job. The release job now downloads a pinned libssl1.1 .deb by name, checks its sha256 and hands it to make-pkg-plus.sh through PS4_PKGTOOL_OPENSSL_LIB.\n\nIssues closed\n\n- #3150 [Idea - Not a bug] Derive default enable settings from configured games for a mod\n- #3151 Unable to trade between fire red and emerald\n- #3153 Problem in Red's AI\n- #3154 [Modding API] No way to replace second frame of animated Pokemon sprites\n- #3155 [Gen 2] Crash when opening PC Box: ROM text SetDefaultBoxNames.Box is not in the cache\n- #3156 Lag druing Flamethrower attack animation\n- #3158 Some NPC Pokémon have the wrong ability\n- #3159 FRLG: script menus are confirmed by the A press that opened them when text is instant (Seagallop ferry stuck between One/Two Island, elevator)\n- #3160 Lua memory grows ~0.1 MB on every quick load (F2) and is never released\n- #3162 Stat increases don't show up when you level up a pokémon with rare candies.\n- #3163 Crosshair problem in PokéNav\n- #3164 Sync Bug\n- #3167 Missing Animations Fire Red\n- #3169 Substitute not working correctly in Gen 3\n- #3170 Strength unobtainable in Emerald\n- #3172 Gen 2: changeblock/CUT edits survive CONTINUE, soft reset and return to title\n- #3173 [FireRed/0.4.8] Opponent Pokémon after the lead are never registered as seen\n- #3174 Copy error in android devices touchscreen\n- #3175 Game random Crashes and makes me reupdate\n\nContributors\n\n- @bryanthaboi\n- @Ellimisty\n- @Fileover\n- @Waifu4Life",
+      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.9-409/gen1recomp%2B%2B-0.4.9-ios-duo.ipa",
+      "size": 44819233,
       "_repo": "bryanthaboi/gen1recomp"
     },
     {
