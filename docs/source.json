@@ -24,6 +24,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.4.11",
+          "buildVersion": "411",
+          "date": "2026-12-13T10:51:53Z",
+          "localizedDescription": "Performance enhancements all gens\n\nIssues closed\n\n- #3192 [Gen3, Modding] Local Generated Cache Issues\n\nContributors\n\n- @bryanthaboi",
+          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.11-411/gen1recomp%2B%2B-0.4.11-ios-duo.ipa",
+          "size": 44824255,
+          "sha256": "9c3f3de78f929c175fe92d8a509227c0be9a08dc0b3afc5528eaa679d3fb4b42",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.10",
           "buildVersion": "410",
           "date": "2026-12-07T18:09:14Z",
@@ -62,16 +72,6 @@
           "size": 44801122,
           "sha256": "f15a9e8eb779d34dc642f7b3ed1135d5104d792724f9e9302bb1ad0c829e7d21",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.6",
-          "buildVersion": "406",
-          "date": "2026-11-15T12:36:48Z",
-          "localizedDescription": "ripped out hand typed rom text and fallbacks, fixed crystal engine flags, odd egg ids, frlg mail, quest log, link names and transitions\n\nContributors\n\n- @bryanthaboi",
-          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.6-406/gen1recomp%2B%2B-0.4.6-ios-duo.ipa",
-          "size": 44804473,
-          "sha256": "2572550cbf01730c8406f1ac61069d9dadee039bca76a9402bd768ff0eed741a",
-          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -83,11 +83,11 @@
           "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking."
         }
       },
-      "version": "0.4.10",
-      "versionDate": "2026-12-07T18:09:14Z",
-      "versionDescription": "Download the right version for your device below.\n\nIssues closed\n\n- #3180 LeafGreen ↔ FireRed: Union Room battle doesn’t start, and exiting traps players behind the Pokémon Center counter\n- #3183 Incorrect Trainer Appears music is being played on many trainer classes when they spot you\n\nContributors\n\n- @bryanthaboi",
-      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.10-410/gen1recomp%2B%2B-0.4.10-ios-duo.ipa",
-      "size": 44818595,
+      "version": "0.4.11",
+      "versionDate": "2026-12-13T10:51:53Z",
+      "versionDescription": "Performance enhancements all gens\n\nIssues closed\n\n- #3192 [Gen3, Modding] Local Generated Cache Issues\n\nContributors\n\n- @bryanthaboi",
+      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.11-411/gen1recomp%2B%2B-0.4.11-ios-duo.ipa",
+      "size": 44824255,
       "_repo": "bryanthaboi/gen1recomp"
     },
     {
