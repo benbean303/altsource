@@ -24,6 +24,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.4.13",
+          "buildVersion": "413",
+          "date": "2026-12-14T22:14:32Z",
+          "localizedDescription": "wtf why does it still say beta\n\nContributors\n\n- @bryanthaboi\n- @Nexhas28",
+          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.13-413/gen1recomp%2B%2B-0.4.13-ios-duo.ipa",
+          "size": 44828887,
+          "sha256": "34bec2dc9dab7849b53086bcbbbc0415789b733299d4c1cea92020401ac049d7",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.12",
           "buildVersion": "412",
           "date": "2026-12-13T14:47:24Z",
@@ -62,16 +72,6 @@
           "size": 44819233,
           "sha256": "a9692efc519e41163cc97ba676f46d90d6c03820e7ed6cc6129a1de4c835805a",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.8",
-          "buildVersion": "408",
-          "date": "2026-11-17T01:16:00Z",
-          "localizedDescription": "Added recomp launcher support and some other junk type stuff\n\nIssues closed\n\n- #887 MacOS Closing game just keeps reopening\n- #960 Missing sounds for logging off & walking into NPCs\n- #1151 [Gold] Following up of #1127\n- #1153 Battle hooks can't gate whether an action happens at all\n- #1154 Red rom not installing.\n- #1188 GoldenRod tower softlock\n\nContributors\n\n- @bryanthaboi\n- @Xarishark",
-          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.8-408/gen1recomp%2B%2B-0.4.8-ios-duo.ipa",
-          "size": 44801782,
-          "sha256": "43b4100ce2f4c824e620d3bb80b2865f3726851aa1f3b2cb4671ccebab45e02b",
-          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -83,11 +83,11 @@
           "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking."
         }
       },
-      "version": "0.4.12",
-      "versionDate": "2026-12-13T14:47:24Z",
-      "versionDescription": "enhancement\n\nContributors\n\n- @bryanthaboi",
-      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.12-412/gen1recomp%2B%2B-0.4.12-ios-duo.ipa",
-      "size": 44825234,
+      "version": "0.4.13",
+      "versionDate": "2026-12-14T22:14:32Z",
+      "versionDescription": "wtf why does it still say beta\n\nContributors\n\n- @bryanthaboi\n- @Nexhas28",
+      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.13-413/gen1recomp%2B%2B-0.4.13-ios-duo.ipa",
+      "size": 44828887,
       "_repo": "bryanthaboi/gen1recomp"
     },
     {
