@@ -24,6 +24,36 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.4.16",
+          "buildVersion": "416",
+          "date": "2026-12-16T18:21:28Z",
+          "localizedDescription": "actually featured\n\nContributors\n\n- @bryanthaboi",
+          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.16-416/gen1recomp%2B%2B-0.4.16-ios-duo.ipa",
+          "size": 44828384,
+          "sha256": "28d044a393a16622427b4751930e17c52e8f6d24adef62ff4e2720cd76ecb2b5",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.4.15",
+          "buildVersion": "415",
+          "date": "2026-12-16T17:45:00Z",
+          "localizedDescription": "featured\n\nContributors\n\n- @bryanthaboi",
+          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.15-415/gen1recomp%2B%2B-0.4.15-ios-duo.ipa",
+          "size": 44828028,
+          "sha256": "696fc5493bc3a4b0adae8228b9f9c1af4753d63012a85304c79fe268de0c5b29",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.4.14",
+          "buildVersion": "414",
+          "date": "2026-12-16T16:50:26Z",
+          "localizedDescription": "smh @ belacmu\n\nIssues closed\n\n- #1642 Gold mod translation do not work in some words\n- #3188 mod.fetch: no POST with a reply, and the User-Agent can't carry the mod's version\n- #3189 Yellow's partner species is hard-coded to PIKACHU, so a mod can't change the partner\n- #3190 Gen 3: wild catches never get an origin game, so Box exports stamp the destination game (PKHeX legality mismatch)\n- #3200 Going into battle cause a line on across the screen\n- #3201 trying mystery events on sapphire crashes\n\nContributors\n\n- @belacmu\n- @bryanthaboi\n- @thibautbus",
+          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.14-414/gen1recomp%2B%2B-0.4.14-ios-duo.ipa",
+          "size": 44828163,
+          "sha256": "cf25877d7fb321e1695eeb8d1b837ce1167e79f4afd4f76ffc954fc0e8ec3e0f",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.13",
           "buildVersion": "413",
           "date": "2026-12-14T22:14:32Z",
@@ -42,36 +72,6 @@
           "size": 44825234,
           "sha256": "9f3c93b686f09def1e9cd4e4b751c04833a0613be6a214f3bf45e16e74ea10f9",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.11",
-          "buildVersion": "411",
-          "date": "2026-12-13T10:51:53Z",
-          "localizedDescription": "Performance enhancements all gens\n\nIssues closed\n\n- #3192 [Gen3, Modding] Local Generated Cache Issues\n\nContributors\n\n- @bryanthaboi",
-          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.11-411/gen1recomp%2B%2B-0.4.11-ios-duo.ipa",
-          "size": 44824255,
-          "sha256": "9c3f3de78f929c175fe92d8a509227c0be9a08dc0b3afc5528eaa679d3fb4b42",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.10",
-          "buildVersion": "410",
-          "date": "2026-12-07T18:09:14Z",
-          "localizedDescription": "Download the right version for your device below.\n\nIssues closed\n\n- #3180 LeafGreen ↔ FireRed: Union Room battle doesn’t start, and exiting traps players behind the Pokémon Center counter\n- #3183 Incorrect Trainer Appears music is being played on many trainer classes when they spot you\n\nContributors\n\n- @bryanthaboi",
-          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.10-410/gen1recomp%2B%2B-0.4.10-ios-duo.ipa",
-          "size": 44818595,
-          "sha256": "86bc5415696ba20833ac4db9198bd1d439b550a3710ab6a7305b285e4e4afb46",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.9",
-          "buildVersion": "409",
-          "date": "2026-12-04T16:41:19Z",
-          "localizedDescription": "security.ubuntu.com now 403s the openssl pool listing the love-ps4 runtime scrapes for libssl1.1, which failed the PS4 release job. The release job now downloads a pinned libssl1.1 .deb by name, checks its sha256 and hands it to make-pkg-plus.sh through PS4_PKGTOOL_OPENSSL_LIB.\n\nIssues closed\n\n- #3150 [Idea - Not a bug] Derive default enable settings from configured games for a mod\n- #3151 Unable to trade between fire red and emerald\n- #3153 Problem in Red's AI\n- #3154 [Modding API] No way to replace second frame of animated Pokemon sprites\n- #3155 [Gen 2] Crash when opening PC Box: ROM text SetDefaultBoxNames.Box is not in the cache\n- #3156 Lag druing Flamethrower attack animation\n- #3158 Some NPC Pokémon have the wrong ability\n- #3159 FRLG: script menus are confirmed by the A press that opened them when text is instant (Seagallop ferry stuck between One/Two Island, elevator)\n- #3160 Lua memory grows ~0.1 MB on every quick load (F2) and is never released\n- #3162 Stat increases don't show up when you level up a pokémon with rare candies.\n- #3163 Crosshair problem in PokéNav\n- #3164 Sync Bug\n- #3167 Missing Animations Fire Red\n- #3169 Substitute not working correctly in Gen 3\n- #3170 Strength unobtainable in Emerald\n- #3172 Gen 2: changeblock/CUT edits survive CONTINUE, soft reset and return to title\n- #3173 [FireRed/0.4.8] Opponent Pokémon after the lead are never registered as seen\n- #3174 Copy error in android devices touchscreen\n- #3175 Game random Crashes and makes me reupdate\n\nContributors\n\n- @bryanthaboi\n- @Ellimisty\n- @Fileover\n- @Waifu4Life",
-          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.9-409/gen1recomp%2B%2B-0.4.9-ios-duo.ipa",
-          "size": 44819233,
-          "sha256": "a9692efc519e41163cc97ba676f46d90d6c03820e7ed6cc6129a1de4c835805a",
-          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -83,11 +83,11 @@
           "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking."
         }
       },
-      "version": "0.4.13",
-      "versionDate": "2026-12-14T22:14:32Z",
-      "versionDescription": "wtf why does it still say beta\n\nContributors\n\n- @bryanthaboi\n- @Nexhas28",
-      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.13-413/gen1recomp%2B%2B-0.4.13-ios-duo.ipa",
-      "size": 44828887,
+      "version": "0.4.16",
+      "versionDate": "2026-12-16T18:21:28Z",
+      "versionDescription": "actually featured\n\nContributors\n\n- @bryanthaboi",
+      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.16-416/gen1recomp%2B%2B-0.4.16-ios-duo.ipa",
+      "size": 44828384,
       "_repo": "bryanthaboi/gen1recomp"
     },
     {
