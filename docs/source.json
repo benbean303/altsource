@@ -24,6 +24,26 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.4.20",
+          "buildVersion": "420",
+          "date": "2026-12-21T23:22:43Z",
+          "localizedDescription": "Wide and tall views show no seam in the Rayquaza, Kyogre and Groudon transition backdrops.\n\nContributors\n\n- @bryanthaboi",
+          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.20-420/gen1recomp%2B%2B-0.4.20-ios-duo.ipa",
+          "size": 44832507,
+          "sha256": "89d881c6b2ef91a46716d1071c8a01f0cd4ca559c0d326657777637448b7840e",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.4.19",
+          "buildVersion": "419",
+          "date": "2026-12-21T22:47:24Z",
+          "localizedDescription": "dev into main\n\nContributors\n\n- @bryanthaboi",
+          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.19-419/gen1recomp%2B%2B-0.4.19-ios-duo.ipa",
+          "size": 44835245,
+          "sha256": "4cb41ef81ffc69582afc3e0e9b29ae559d1bd2a8f1118d0bccfa2d72f45ba1ad",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.18",
           "buildVersion": "418",
           "date": "2026-12-17T20:59:18Z",
@@ -52,26 +72,6 @@
           "size": 44828384,
           "sha256": "28d044a393a16622427b4751930e17c52e8f6d24adef62ff4e2720cd76ecb2b5",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.15",
-          "buildVersion": "415",
-          "date": "2026-12-16T17:45:00Z",
-          "localizedDescription": "featured\n\nContributors\n\n- @bryanthaboi",
-          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.15-415/gen1recomp%2B%2B-0.4.15-ios-duo.ipa",
-          "size": 44828028,
-          "sha256": "696fc5493bc3a4b0adae8228b9f9c1af4753d63012a85304c79fe268de0c5b29",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.14",
-          "buildVersion": "414",
-          "date": "2026-12-16T16:50:26Z",
-          "localizedDescription": "smh @ belacmu\n\nIssues closed\n\n- #1642 Gold mod translation do not work in some words\n- #3188 mod.fetch: no POST with a reply, and the User-Agent can't carry the mod's version\n- #3189 Yellow's partner species is hard-coded to PIKACHU, so a mod can't change the partner\n- #3190 Gen 3: wild catches never get an origin game, so Box exports stamp the destination game (PKHeX legality mismatch)\n- #3200 Going into battle cause a line on across the screen\n- #3201 trying mystery events on sapphire crashes\n\nContributors\n\n- @belacmu\n- @bryanthaboi\n- @thibautbus",
-          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.14-414/gen1recomp%2B%2B-0.4.14-ios-duo.ipa",
-          "size": 44828163,
-          "sha256": "cf25877d7fb321e1695eeb8d1b837ce1167e79f4afd4f76ffc954fc0e8ec3e0f",
-          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -83,11 +83,11 @@
           "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking."
         }
       },
-      "version": "0.4.18",
-      "versionDate": "2026-12-17T20:59:18Z",
-      "versionDescription": "dev into main\n\nContributors\n\n- @bryanthaboi",
-      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.18-418/gen1recomp%2B%2B-0.4.18-ios-duo.ipa",
-      "size": 44834579,
+      "version": "0.4.20",
+      "versionDate": "2026-12-21T23:22:43Z",
+      "versionDescription": "Wide and tall views show no seam in the Rayquaza, Kyogre and Groudon transition backdrops.\n\nContributors\n\n- @bryanthaboi",
+      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.20-420/gen1recomp%2B%2B-0.4.20-ios-duo.ipa",
+      "size": 44832507,
       "_repo": "bryanthaboi/gen1recomp"
     },
     {
