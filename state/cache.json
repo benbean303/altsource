@@ -179,84 +179,6 @@
     "hasIcon": true,
     "scanVersion": 2
   },
-  "974220636:48273010:2026-12-30T21:38:27Z": {
-    "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
-    "name": "gen1recomp++",
-    "version": "0.4.28",
-    "buildVersion": "428",
-    "minOSVersion": "15.0",
-    "sdkVersion": "26.2",
-    "usesScenes": true,
-    "entitlements": [
-      "com.apple.developer.healthkit",
-      "get-task-allow"
-    ],
-    "privacy": {
-      "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking.",
-      "NSMicrophoneUsageDescription": "Chatot learns what you say with the move Chatter."
-    },
-    "sha256": "b656e48c6b1a064f1233f1bbb140ff43b127102d991ed4e0fb7d133ba8604701",
-    "hasIcon": true,
-    "scanVersion": 2,
-    "duo": {
-      "tag": "duo-com.theboisclub.gen1recompplusplus-0.4.28-428",
-      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.28-428/gen1recomp%2B%2B-0.4.28-ios-duo.ipa",
-      "size": 48274272,
-      "sha256": "ca09632df7b99fd4e2376c0c7a9f8be4eadcfc9abed4d845cc7bf60a0eb1843f"
-    }
-  },
-  "974362059:48272214:2026-12-30T22:12:22Z": {
-    "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
-    "name": "gen1recomp++",
-    "version": "0.4.29",
-    "buildVersion": "429",
-    "minOSVersion": "15.0",
-    "sdkVersion": "26.2",
-    "usesScenes": true,
-    "entitlements": [
-      "com.apple.developer.healthkit",
-      "get-task-allow"
-    ],
-    "privacy": {
-      "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking.",
-      "NSMicrophoneUsageDescription": "Chatot learns what you say with the move Chatter."
-    },
-    "sha256": "b70d8b0182633c2a0f2d9b1420660e8f3dd7e53c8540345559ea4bd94bca6325",
-    "hasIcon": true,
-    "scanVersion": 2,
-    "duo": {
-      "tag": "duo-com.theboisclub.gen1recompplusplus-0.4.29-429",
-      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.29-429/gen1recomp%2B%2B-0.4.29-ios-duo.ipa",
-      "size": 48273592,
-      "sha256": "e6c36bed8d44ff85c9bf9c4e2e9f7632f534825a0639523e39cae2278b91b796"
-    }
-  },
-  "975557916:48276519:2026-12-31T02:55:03Z": {
-    "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
-    "name": "gen1recomp++",
-    "version": "0.4.30",
-    "buildVersion": "430",
-    "minOSVersion": "15.0",
-    "sdkVersion": "26.2",
-    "usesScenes": true,
-    "entitlements": [
-      "com.apple.developer.healthkit",
-      "get-task-allow"
-    ],
-    "privacy": {
-      "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking.",
-      "NSMicrophoneUsageDescription": "Chatot learns what you say with the move Chatter."
-    },
-    "sha256": "cb46ac36822bb785680ac526ddc0a363a0d4425bc345d539c384fa025961a68f",
-    "hasIcon": true,
-    "scanVersion": 2,
-    "duo": {
-      "tag": "duo-com.theboisclub.gen1recompplusplus-0.4.30-430",
-      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.30-430/gen1recomp%2B%2B-0.4.30-ios-duo.ipa",
-      "size": 48277629,
-      "sha256": "ef2451ac312d7342e3e174482be575a4deebdafa5be5c354d7007ee5d4888637"
-    }
-  },
   "976029642:48285109:2026-12-31T04:55:09Z": {
     "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
     "name": "gen1recomp++",
@@ -326,6 +248,84 @@
       "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.32-432/gen1recomp%2B%2B-0.4.32-ios-duo.ipa",
       "size": 48289035,
       "sha256": "df9837bd3afe2c099b6734bf5ddaa7ce0d00724a2fd6bef67e71bcb7473404c0"
+    }
+  },
+  "979143775:48298101:2026-12-31T16:48:42Z": {
+    "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
+    "name": "gen1recomp++",
+    "version": "0.4.33",
+    "buildVersion": "433",
+    "minOSVersion": "15.0",
+    "sdkVersion": "26.2",
+    "usesScenes": true,
+    "entitlements": [
+      "com.apple.developer.healthkit",
+      "get-task-allow"
+    ],
+    "privacy": {
+      "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking.",
+      "NSMicrophoneUsageDescription": "Chatot learns what you say with the move Chatter."
+    },
+    "sha256": "ad84e8af3ee48c8afecc75cd3f9ce0cedd01d6439289b32e5a5189345507ad2f",
+    "hasIcon": true,
+    "scanVersion": 2,
+    "duo": {
+      "tag": "duo-com.theboisclub.gen1recompplusplus-0.4.33-433",
+      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.33-433/gen1recomp%2B%2B-0.4.33-ios-duo.ipa",
+      "size": 48299461,
+      "sha256": "f738f82fee7f5a7d1e9b547da52654b550e94d83d47b7a65a625b4f19bad6eff"
+    }
+  },
+  "979366060:48298277:2026-12-31T17:38:49Z": {
+    "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
+    "name": "gen1recomp++",
+    "version": "0.4.34",
+    "buildVersion": "434",
+    "minOSVersion": "15.0",
+    "sdkVersion": "26.2",
+    "usesScenes": true,
+    "entitlements": [
+      "com.apple.developer.healthkit",
+      "get-task-allow"
+    ],
+    "privacy": {
+      "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking.",
+      "NSMicrophoneUsageDescription": "Chatot learns what you say with the move Chatter."
+    },
+    "sha256": "e0da94ddf59c6c2221c320d1594d8593e493b8c9c88d3ee83b99832ff3bcd56c",
+    "hasIcon": true,
+    "scanVersion": 2,
+    "duo": {
+      "tag": "duo-com.theboisclub.gen1recompplusplus-0.4.34-434",
+      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.34-434/gen1recomp%2B%2B-0.4.34-ios-duo.ipa",
+      "size": 48299616,
+      "sha256": "1907078ffe2c2113d6ba624954468398abd9e0fbe102753cd17a2cd3c53063ea"
+    }
+  },
+  "979565843:48299684:2026-12-31T18:24:50Z": {
+    "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
+    "name": "gen1recomp++",
+    "version": "0.4.35",
+    "buildVersion": "435",
+    "minOSVersion": "15.0",
+    "sdkVersion": "26.2",
+    "usesScenes": true,
+    "entitlements": [
+      "com.apple.developer.healthkit",
+      "get-task-allow"
+    ],
+    "privacy": {
+      "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking.",
+      "NSMicrophoneUsageDescription": "Chatot learns what you say with the move Chatter."
+    },
+    "sha256": "051f794b5ee927742e0c45029a4ffae2be0270e72159c76877116a873da2d167",
+    "hasIcon": true,
+    "scanVersion": 2,
+    "duo": {
+      "tag": "duo-com.theboisclub.gen1recompplusplus-0.4.35-435",
+      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.35-435/gen1recomp%2B%2B-0.4.35-ios-duo.ipa",
+      "size": 48301118,
+      "sha256": "31e28fab59b31cee27e9ee318fd79f38f469c78762c102824635f895ff10f7a5"
     }
   }
 }

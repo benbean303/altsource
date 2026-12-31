@@ -24,6 +24,36 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.4.35",
+          "buildVersion": "435",
+          "date": "2026-12-31T18:25:11Z",
+          "localizedDescription": "Download the right version for your device below.\n\nIssues closed\n\n- #3274 pokemon center colliders\n\nContributors\n\n- @bryanthaboi",
+          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.35-435/gen1recomp%2B%2B-0.4.35-ios-duo.ipa",
+          "size": 48301118,
+          "sha256": "31e28fab59b31cee27e9ee318fd79f38f469c78762c102824635f895ff10f7a5",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.4.34",
+          "buildVersion": "434",
+          "date": "2026-12-31T17:39:11Z",
+          "localizedDescription": "Download the right version for your device below.\n\nIssues closed\n\n- #3267 Pokemon Sprites errors GTS and chain encounters\n\nContributors\n\n- @bryanthaboi",
+          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.34-434/gen1recomp%2B%2B-0.4.34-ios-duo.ipa",
+          "size": 48299616,
+          "sha256": "1907078ffe2c2113d6ba624954468398abd9e0fbe102753cd17a2cd3c53063ea",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.4.33",
+          "buildVersion": "433",
+          "date": "2026-12-31T16:49:16Z",
+          "localizedDescription": "Download the right version for your device below.\n\nIssues closed\n\n- #3245 HeartGold: using Fly crashes the game (Scene.lua:613, attempt to call method 'camera')\n\nContributors\n\n- @bryanthaboi",
+          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.33-433/gen1recomp%2B%2B-0.4.33-ios-duo.ipa",
+          "size": 48299461,
+          "sha256": "f738f82fee7f5a7d1e9b547da52654b550e94d83d47b7a65a625b4f19bad6eff",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.32",
           "buildVersion": "432",
           "date": "2026-12-31T15:02:27Z",
@@ -42,36 +72,6 @@
           "size": 48286985,
           "sha256": "2cef6cfc30f9dc1ee9ff0752a2539b952fd8042ccfe07708be18241605b5b1ab",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.30",
-          "buildVersion": "430",
-          "date": "2026-12-31T02:55:23Z",
-          "localizedDescription": "wooblefest\n\nContributors\n\n- @bryanthaboi\n- @poooooby",
-          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.30-430/gen1recomp%2B%2B-0.4.30-ios-duo.ipa",
-          "size": 48277629,
-          "sha256": "ef2451ac312d7342e3e174482be575a4deebdafa5be5c354d7007ee5d4888637",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.29",
-          "buildVersion": "429",
-          "date": "2026-12-30T22:12:24Z",
-          "localizedDescription": "- The Black and White title menu has EXIT GAME, which was missing.\n- NINTENDO WFC SETTINGS and MIC TEST are gone from that menu, since they did nothing.\n- In HeartGold and SoulSilver, B no longer sends you back to the title screen when you choose a boy or a girl.\n\nContributors\n\n- @bryanthaboi",
-          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.29-429/gen1recomp%2B%2B-0.4.29-ios-duo.ipa",
-          "size": 48273592,
-          "sha256": "e6c36bed8d44ff85c9bf9c4e2e9f7632f534825a0639523e39cae2278b91b796",
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.28",
-          "buildVersion": "428",
-          "date": "2026-12-30T21:38:28Z",
-          "localizedDescription": "- Custom carts work for HeartGold, SoulSilver, Black and White.\n- ID Sync works for them too, so your name and ID can match across your saves.\n- Both buttons sit under the cartridge in the launcher, like in the older games. Mods and Settings are still at the top of the launcher.\n- The note about unfinished story events is gone for Black and White. Both have been run from a new game through the second credits.\n- The BETA tags in the game picker stay inside their buttons on phones.\n\nContributors\n\n- @bryanthaboi",
-          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.28-428/gen1recomp%2B%2B-0.4.28-ios-duo.ipa",
-          "size": 48274272,
-          "sha256": "ca09632df7b99fd4e2376c0c7a9f8be4eadcfc9abed4d845cc7bf60a0eb1843f",
-          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -84,11 +84,11 @@
           "NSMicrophoneUsageDescription": "Chatot learns what you say with the move Chatter."
         }
       },
-      "version": "0.4.32",
-      "versionDate": "2026-12-31T15:02:27Z",
-      "versionDescription": "mods list smooth as eggs\n\nContributors\n\n- @bryanthaboi",
-      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.32-432/gen1recomp%2B%2B-0.4.32-ios-duo.ipa",
-      "size": 48289035,
+      "version": "0.4.35",
+      "versionDate": "2026-12-31T18:25:11Z",
+      "versionDescription": "Download the right version for your device below.\n\nIssues closed\n\n- #3274 pokemon center colliders\n\nContributors\n\n- @bryanthaboi",
+      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.35-435/gen1recomp%2B%2B-0.4.35-ios-duo.ipa",
+      "size": 48301118,
       "_repo": "bryanthaboi/gen1recomp"
     },
     {
