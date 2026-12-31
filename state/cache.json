@@ -39,32 +39,6 @@
     "hasIcon": true,
     "scanVersion": 2
   },
-  "687405755:166772750:2026-10-29T04:58:30Z": {
-    "bundleIdentifier": "com.kuschqin.madeira.steamui",
-    "name": "iDeck",
-    "version": "0.1.3",
-    "buildVersion": "99",
-    "minOSVersion": "26.0",
-    "sdkVersion": "27.0",
-    "usesScenes": true,
-    "entitlements": [
-      "com.apple.developer.kernel.increased-memory-limit",
-      "com.apple.security.cs.allow-jit",
-      "get-task-allow"
-    ],
-    "privacy": {
-      "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer."
-    },
-    "sha256": "c09687a26e6695a329348a869a74bacf004217713d4fd7c223b5263f818552a1",
-    "hasIcon": true,
-    "scanVersion": 2,
-    "duo": {
-      "tag": "duo-com.kuschqin.madeira.steamui-0.1.3-99",
-      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.kuschqin.madeira.steamui-0.1.3-99/iDeck-0.1.3-alpha.4-build99-duo.ipa",
-      "size": 167374202,
-      "sha256": "d0aed4be0d8d8049da03aff7b909ee919483cdbf938f9a656f587d602e1537f0"
-    }
-  },
   "695825263:117764166:2026-10-31T16:06:58Z": {
     "bundleIdentifier": "com.zemabinks.gtamp.enginelanlab",
     "name": "ZGTA V",
@@ -143,13 +117,7 @@
     },
     "sha256": "e202fb95e97bd74191da321b34f85600a884d29613dde87bb2dc7a45439f17fe",
     "hasIcon": true,
-    "scanVersion": 2,
-    "duo": {
-      "tag": "duo-com.kuschqin.madeira.steamui-0.1.3-143",
-      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.kuschqin.madeira.steamui-0.1.3-143/iDeck-0.1.3-alpha.5-build143-duo.ipa",
-      "size": 166992052,
-      "sha256": "13638887f05680958d1ffb5ececaf2ca8570169ca77ed9aab2c0517930dad3f5"
-    }
+    "scanVersion": 2
   },
   "716063183:173835258:2026-11-06T05:44:25Z": {
     "bundleIdentifier": "com.kuschqin.madeira.steamui",
@@ -169,13 +137,7 @@
     },
     "sha256": "caf3be231ec7968ca337287d603d90b2674179a362715292d2ddb302d5cacb65",
     "hasIcon": true,
-    "scanVersion": 2,
-    "duo": {
-      "tag": "duo-com.kuschqin.madeira.steamui-0.1.3-145",
-      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.kuschqin.madeira.steamui-0.1.3-145/iDeck-0.1.3-alpha.6-build145-duo.ipa",
-      "size": 174480716,
-      "sha256": "b295b0f07d6b824c799035b49d1998729af975c8ad7af15e68b170544ac4a71c"
-    }
+    "scanVersion": 2
   },
   "944642831:173287432:2026-12-26T05:26:37Z": {
     "bundleIdentifier": "com.kuschqin.madeira.steamui",
@@ -195,13 +157,7 @@
     },
     "sha256": "d64c9e8f1f9c3b81b4553d6ec75284d69a094640911ab1e05e6f0dfc2e98159c",
     "hasIcon": true,
-    "scanVersion": 2,
-    "duo": {
-      "tag": "duo-com.kuschqin.madeira.steamui-0.1.3-791",
-      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.kuschqin.madeira.steamui-0.1.3-791/iDeck-0.1.3-alpha.7-build791-duo.ipa",
-      "size": 173932507,
-      "sha256": "102e30da3a2341afe73b6076dc7ffa106f58f9037189c552ddbf650d851408f3"
-    }
+    "scanVersion": 2
   },
   "947690558:173289418:2026-12-26T17:24:56Z": {
     "bundleIdentifier": "com.kuschqin.madeira.steamui",
@@ -221,65 +177,7 @@
     },
     "sha256": "50547094c1651f83c237225eaba35c21db481f500255b4ffe6d6765b9de674ea",
     "hasIcon": true,
-    "scanVersion": 2,
-    "duo": {
-      "tag": "duo-com.kuschqin.madeira.steamui-0.1.3-793",
-      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.kuschqin.madeira.steamui-0.1.3-793/iDeck-0.1.3-alpha.8-build793-duo.ipa",
-      "size": 173934733,
-      "sha256": "7a59323eb6cbdf821c489f7e40505204815201cecb579ac4773fe0815b7d239f"
-    }
-  },
-  "972813042:48263281:2026-12-30T16:39:16Z": {
-    "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
-    "name": "gen1recomp++",
-    "version": "0.4.25",
-    "buildVersion": "425",
-    "minOSVersion": "15.0",
-    "sdkVersion": "26.2",
-    "usesScenes": true,
-    "entitlements": [
-      "com.apple.developer.healthkit",
-      "get-task-allow"
-    ],
-    "privacy": {
-      "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking.",
-      "NSMicrophoneUsageDescription": "Chatot learns what you say with the move Chatter."
-    },
-    "sha256": "c2f96d72527b68fb1ec08d98019b04ebc93d9500ca266e3a58c72fb954fb1abf",
-    "hasIcon": true,
-    "scanVersion": 2,
-    "duo": {
-      "tag": "duo-com.theboisclub.gen1recompplusplus-0.4.25-425",
-      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.25-425/gen1recomp%2B%2B-0.4.25-ios-duo.ipa",
-      "size": 48264665,
-      "sha256": "7a8d7d12f75595f9a492df6ecd33c6b8ade9da648d5b062b1a1f41e7a2bbeb9e"
-    }
-  },
-  "973629717:48265518:2026-12-30T19:27:32Z": {
-    "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
-    "name": "gen1recomp++",
-    "version": "0.4.26",
-    "buildVersion": "426",
-    "minOSVersion": "15.0",
-    "sdkVersion": "26.2",
-    "usesScenes": true,
-    "entitlements": [
-      "com.apple.developer.healthkit",
-      "get-task-allow"
-    ],
-    "privacy": {
-      "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking.",
-      "NSMicrophoneUsageDescription": "Chatot learns what you say with the move Chatter."
-    },
-    "sha256": "b478f31dd3ce1879cabf7ec9b54739d74aff751b2cc11bda1394ed09084e0dee",
-    "hasIcon": true,
-    "scanVersion": 2,
-    "duo": {
-      "tag": "duo-com.theboisclub.gen1recompplusplus-0.4.26-426",
-      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.26-426/gen1recomp%2B%2B-0.4.26-ios-duo.ipa",
-      "size": 48267016,
-      "sha256": "c0ecee34040df55a04a92a2d6359692d0dc1c4b419582e936e1abb6a3c793f6e"
-    }
+    "scanVersion": 2
   },
   "974074698:48270377:2026-12-30T21:05:29Z": {
     "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
@@ -358,5 +256,76 @@
       "size": 48273592,
       "sha256": "e6c36bed8d44ff85c9bf9c4e2e9f7632f534825a0639523e39cae2278b91b796"
     }
+  },
+  "975557916:48276519:2026-12-31T02:55:03Z": {
+    "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
+    "name": "gen1recomp++",
+    "version": "0.4.30",
+    "buildVersion": "430",
+    "minOSVersion": "15.0",
+    "sdkVersion": "26.2",
+    "usesScenes": true,
+    "entitlements": [
+      "com.apple.developer.healthkit",
+      "get-task-allow"
+    ],
+    "privacy": {
+      "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking.",
+      "NSMicrophoneUsageDescription": "Chatot learns what you say with the move Chatter."
+    },
+    "sha256": "cb46ac36822bb785680ac526ddc0a363a0d4425bc345d539c384fa025961a68f",
+    "hasIcon": true,
+    "scanVersion": 2,
+    "duo": {
+      "tag": "duo-com.theboisclub.gen1recompplusplus-0.4.30-430",
+      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.30-430/gen1recomp%2B%2B-0.4.30-ios-duo.ipa",
+      "size": 48277629,
+      "sha256": "ef2451ac312d7342e3e174482be575a4deebdafa5be5c354d7007ee5d4888637"
+    }
+  },
+  "976029642:48285109:2026-12-31T04:55:09Z": {
+    "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
+    "name": "gen1recomp++",
+    "version": "0.4.31",
+    "buildVersion": "431",
+    "minOSVersion": "15.0",
+    "sdkVersion": "26.2",
+    "usesScenes": true,
+    "entitlements": [
+      "com.apple.developer.healthkit",
+      "get-task-allow"
+    ],
+    "privacy": {
+      "NSHealthShareUsageDescription": "The Pokéwalker mod reads your step count to give your Pokémon party experience points for real-world walking.",
+      "NSMicrophoneUsageDescription": "Chatot learns what you say with the move Chatter."
+    },
+    "sha256": "e3fd7bab8175443dfe7532ad926b5ae9cee94ca874361d4dfee279cada4c32d1",
+    "hasIcon": true,
+    "scanVersion": 2,
+    "duo": {
+      "tag": "duo-com.theboisclub.gen1recompplusplus-0.4.31-431",
+      "url": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.31-431/gen1recomp%2B%2B-0.4.31-ios-duo.ipa",
+      "size": 48286985,
+      "sha256": "2cef6cfc30f9dc1ee9ff0752a2539b952fd8042ccfe07708be18241605b5b1ab"
+    }
+  },
+  "976284822:61517171:2026-12-31T06:01:16Z": {
+    "bundleIdentifier": "com.kuscholar.ideck.native",
+    "name": "iDeck",
+    "version": "0.2.0",
+    "buildVersion": "810",
+    "minOSVersion": "27.0",
+    "sdkVersion": "27.2",
+    "usesScenes": true,
+    "entitlements": [
+      "com.apple.developer.kernel.increased-memory-limit",
+      "get-task-allow"
+    ],
+    "privacy": {
+      "NSLocalNetworkUsageDescription": "iDeck pairs with this iPhone and connects to its local developer service. Steam also uses the local network."
+    },
+    "sha256": "8bf532976711096fd1e30de62954c68ef866ac1cd575d276799cc17291e3f22e",
+    "hasIcon": true,
+    "scanVersion": 2
   }
 }

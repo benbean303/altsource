@@ -4,10 +4,10 @@
     "bryanthaboi/gen1recomp": {
       "name": "gen1recomp++",
       "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
-      "version": "0.4.29",
-      "buildVersion": "429",
-      "updatedAt": "2026-12-30T22:12:24Z",
-      "latestTag": "v0.4.29",
+      "version": "0.4.31",
+      "buildVersion": "431",
+      "updatedAt": "2026-12-31T04:55:13Z",
+      "latestTag": "v0.4.31",
       "iconURL": "https://benbean303.github.io/altsource/icons/com.theboisclub.gen1recompplusplus.png",
       "versions": 5,
       "sdkVersion": "26.2",
@@ -17,17 +17,22 @@
     },
     "kuscholar/iDeck": {
       "name": "iDeck",
-      "bundleIdentifier": "com.kuschqin.madeira.steamui",
-      "version": "0.1.3",
-      "buildVersion": "793",
-      "updatedAt": "2026-12-26T17:25:18Z",
-      "latestTag": "v0.1.3-alpha.8",
-      "iconURL": "https://benbean303.github.io/altsource/icons/com.kuschqin.madeira.steamui.png",
-      "versions": 5,
-      "sdkVersion": "27.0",
-      "duo": "patched",
-      "state": "ok",
-      "messages": []
+      "bundleIdentifier": "com.kuscholar.ideck.native",
+      "version": "0.2.0",
+      "buildVersion": "810",
+      "updatedAt": "2026-12-31T06:01:52Z",
+      "latestTag": "v0.2.0-beta.1",
+      "iconURL": "https://benbean303.github.io/altsource/icons/com.kuscholar.ideck.native.png",
+      "versions": 1,
+      "sdkVersion": "27.2",
+      "duo": "ready",
+      "state": "warning",
+      "messages": [
+        "v0.1.3-alpha.8: skipped, bundle ID com.kuschqin.madeira.steamui differs from latest (com.kuscholar.ideck.native)",
+        "v0.1.3-alpha.7: skipped, bundle ID com.kuschqin.madeira.steamui differs from latest (com.kuscholar.ideck.native)",
+        "v0.1.3-alpha.6: skipped, bundle ID com.kuschqin.madeira.steamui differs from latest (com.kuscholar.ideck.native)",
+        "v0.1.3-alpha.5: skipped, bundle ID com.kuschqin.madeira.steamui differs from latest (com.kuscholar.ideck.native)"
+      ]
     },
     "zemabinks/ZGTA-V": {
       "name": "ZGTA V",
