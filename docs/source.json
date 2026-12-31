@@ -24,6 +24,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.4.32",
+          "buildVersion": "432",
+          "date": "2026-12-31T15:02:27Z",
+          "localizedDescription": "mods list smooth as eggs\n\nContributors\n\n- @bryanthaboi",
+          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.32-432/gen1recomp%2B%2B-0.4.32-ios-duo.ipa",
+          "size": 48289035,
+          "sha256": "df9837bd3afe2c099b6734bf5ddaa7ce0d00724a2fd6bef67e71bcb7473404c0",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.4.31",
           "buildVersion": "431",
           "date": "2026-12-31T04:55:13Z",
@@ -62,16 +72,6 @@
           "size": 48274272,
           "sha256": "ca09632df7b99fd4e2376c0c7a9f8be4eadcfc9abed4d845cc7bf60a0eb1843f",
           "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.4.27",
-          "buildVersion": "427",
-          "date": "2026-12-30T21:05:35Z",
-          "localizedDescription": "- SoulSilver, Black and White are in the launcher, next to HeartGold. All four DS games are in BETA.\n- To play them, import a clean, untrimmed .nds file in English:\n  - HeartGold: US version, 128 MiB\n  - SoulSilver: US or European version, 128 MiB\n  - Black and White: the USA/Europe version, 256 MiB\n- Black and White no longer show brown squares on blocked spots, and Strength boulders are the right size.\n- Mods can add new species in HeartGold and SoulSilver. If the mod is removed, its Pokemon are set aside and come back when the mod does.\n- Mods made for API 3 can change more fields, and three of their hooks now work as they do in API 2.\n\nThe mod changes are by poooooby (wooble).\n\nContributors\n\n- @bryanthaboi\n- @poooooby",
-          "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.27-427/gen1recomp%2B%2B-0.4.27-ios-duo.ipa",
-          "size": 48271983,
-          "sha256": "4d4ef6c19778c73b8f7157a82c1a3231f0407095b5bbd847dcb5a06017339564",
-          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -84,11 +84,11 @@
           "NSMicrophoneUsageDescription": "Chatot learns what you say with the move Chatter."
         }
       },
-      "version": "0.4.31",
-      "versionDate": "2026-12-31T04:55:13Z",
-      "versionDescription": "wooblefest 2k is because wooble was born in the year 2000\n\nContributors\n\n- @bryanthaboi\n- @poooooby",
-      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.31-431/gen1recomp%2B%2B-0.4.31-ios-duo.ipa",
-      "size": 48286985,
+      "version": "0.4.32",
+      "versionDate": "2026-12-31T15:02:27Z",
+      "versionDescription": "mods list smooth as eggs\n\nContributors\n\n- @bryanthaboi",
+      "downloadURL": "https://github.com/benbean303/altsource/releases/download/duo-com.theboisclub.gen1recompplusplus-0.4.32-432/gen1recomp%2B%2B-0.4.32-ios-duo.ipa",
+      "size": 48289035,
       "_repo": "bryanthaboi/gen1recomp"
     },
     {
